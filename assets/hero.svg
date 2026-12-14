@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Daniel Levy, développeur Node.js / React et IA générative. Cadrer, construire, livrer.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#111C33"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="340" rx="20" fill="url(#bg)"/>
+  <rect x="64" y="62" width="56" height="5" rx="2.5" fill="url(#acc)"/>
+
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+    <text x="64" y="118" fill="#F8FAFC" font-size="46" font-weight="700">Daniel Levy</text>
+    <text x="64" y="160" fill="#38BDF8" font-size="23" font-weight="600">Développeur Node.js / React &amp; IA générative</text>
+    <text x="64" y="212" fill="#CBD5E1" font-size="20">Je branche l'IA générative sur des applications métier,</text>
+    <text x="64" y="240" fill="#CBD5E1" font-size="20">de l'API à la mise en production.</text>
+    <circle cx="72" cy="284" r="6" fill="#34D399"/>
+    <text x="90" y="290" fill="#94A3B8" font-size="17">Disponible immédiatement · Paris, sur site ou remote</text>
+
+    <!-- pyramide : cadrer, construire, livrer -->
+    <g font-size="17" font-weight="600" text-anchor="middle">
+      <polygon points="960,62 1010,132 910,132" fill="#38BDF8"/>
+      <polygon points="904,142 1016,142 1062,206 858,206" fill="#6FA4F9"/>
+      <polygon points="852,216 1068,216 1114,280 806,280" fill="#A78BFA"/>
+      <text x="960" y="118" fill="#0B1220" font-size="14">Cadrer</text>
+      <text x="960" y="181" fill="#0B1220">Construire</text>
+      <text x="960" y="255" fill="#0B1220">Livrer</text>
+    </g>
+  </g>
+</svg>
