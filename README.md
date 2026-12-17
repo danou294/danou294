@@ -27,15 +27,6 @@ Je prends un besoin métier et je le mène jusqu'à la mise en production. Freel
 3. **Je code avec des agents IA** (Claude Code, Codex). Ils écrivent et relisent avec moi, et un agent dédié relit la sécurité de chaque palier.
 4. **Je livre.** De l'API à la mise en production, puis les itérations.
 
-Les outils que je publie ici sont ceux que j'utilise tous les jours pour travailler de cette façon.
-
-## Ce que je construis en ce moment
-
-| Dépôt | Ce que ça fait |
-|---|---|
-| [**sayo**](https://github.com/danou294/sayo) | Dictée vocale macOS transcrite en local (whisper.cpp) et réécrite par Claude Code, avec un robot de réunion Google Meet : transcription, coaching en direct, compte rendu. |
-| [**agent-hotel**](https://github.com/danou294/agent-hotel) | Un hôtel isométrique où des agents IA échangent skills, tâches et méthodes, via MCP. |
-
 Je raconte ces process en vidéo sur TikTok : [**L'IA en pratique** (@lia.en.pratique)](https://www.tiktok.com/@lia.en.pratique).
 
 ## Ce que j'ai livré
